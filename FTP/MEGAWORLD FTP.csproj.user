@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <_LastSelectedProfileId>C:\Users\CTejano\Documents\Programs\CSharp\FTP\FTP\Properties\PublishProfiles\ClickOnceProfile.pubxml</_LastSelectedProfileId>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Update="Create_Profile.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Explorer.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FTP_ViewGrid.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="LogControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="mesagebox.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Messagebox_inputbox.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

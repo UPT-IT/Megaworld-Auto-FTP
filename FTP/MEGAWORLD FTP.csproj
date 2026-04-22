@@ -1,0 +1,110 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup Label="Globals">
+    <WebView2UseWinRT>False</WebView2UseWinRT>
+    <WebView2EnableCsWinRTProjection>False</WebView2EnableCsWinRTProjection>
+    <WV2WinRTExplicitIncludesOnly>True</WV2WinRTExplicitIncludesOnly>
+    <WebView2LoaderPreference>Dynamic</WebView2LoaderPreference>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>True</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AnalysisLevel>6.0-minimum</AnalysisLevel>
+    <ApplicationIcon>bin\publish\Icon\megaworldftp.ico</ApplicationIcon>
+    <PackAsTool>True</PackAsTool>
+    <GenerateDocumentationFile>False</GenerateDocumentationFile>
+	<AssemblyVersion>1.0.0.*</AssemblyVersion>
+	<FileVersion>1.0.0.*</FileVersion>
+	<Deterministic>false</Deterministic>
+    <PackageIcon>megaworldftp.ico</PackageIcon>
+    <Version>1.0.1</Version>
+    <EnableNETAnalyzers>True</EnableNETAnalyzers>
+    <TargetFramework>net6.0-windows</TargetFramework>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Authors>CTejano</Authors>
+    <Company>Megaworld Corp.</Company>
+    <Product>Megaworld Auto FTP</Product>
+    <Title>Megaworld Auto FTP</Title>
+    <PackageOutputPath>bin\Debug\</PackageOutputPath>
+    <StartupObject>Program</StartupObject>
+    <AssemblyName>MEGAWORLD AUTO FTP</AssemblyName>
+    <IncludeSymbols>False</IncludeSymbols>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
+    <WarningLevel>2</WarningLevel>
+    <TreatWarningsAsErrors>False</TreatWarningsAsErrors>
+    <Optimize>True</Optimize>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|AnyCPU'">
+    <WarningLevel>2</WarningLevel>
+    <TreatWarningsAsErrors>False</TreatWarningsAsErrors>
+    <Optimize>False</Optimize>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="ToastPendingData.cs" />
+    <Compile Remove="ToastPendingData.Designer.cs" />
+	 
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Remove="ToastPendingData.resx" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="bin\publish\Icon\megaworldftp.ico">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="bin\publish\Icon\megaworldftp.ico">
+      <Pack>True</Pack>
+      <PackagePath>\</PackagePath>
+    </None>
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="FluentFTP" Version="52.1.0" />
+    <PackageReference Include="FluentFTP.Logging" Version="1.0.0" />
+    <PackageReference Include="MetroModernUI" Version="1.4.0" />
+    <PackageReference Include="Microsoft.Toolkit.Uwp.Notifications" Version="7.1.3" />
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.3296.44" />
+    <PackageReference Include="Newtonsoft.JsonResult" Version="1.0.5778.10762" />
+    <PackageReference Include="SSH.NET" Version="2025.0.0" />
+    <PackageReference Include="System.Resources.Extensions" Version="9.0.6" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="Properties\Resources.Designer.cs">
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Update="Properties\Settings.Designer.cs">
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+    </Compile>
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Update="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+
+</Project>
